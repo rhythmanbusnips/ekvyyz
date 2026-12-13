@@ -1,0 +1,32 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Local secrets — never commit these files
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local logs and data
+*.log
+*.sqlite
+*.sqlite3
+instance/
